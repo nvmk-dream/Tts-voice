@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+string app_name
+string download_btn
+string download_desc
+string download_title
+string downloading
+string generate_audio
+string playback_ready
+string record_sample
+string sample_voice_label
+string studio_title
+string synthesizing
+string text_input_hint
+style Theme.DreamTTS

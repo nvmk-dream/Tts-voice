@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Dream TTS</string>
+    <string name="download_btn">Download Models Now</string>
+    <string name="download_desc">One-time download (~45MB) for 100% offline natural Tamil female voice studio and voice cloning.</string>
+    <string name="download_title">Download Voice Models</string>
+    <string name="downloading">Downloading voice assets (%1$d%%)…</string>
+    <string name="generate_audio">Generate Natural Speech</string>
+    <string name="playback_ready">Speech ready to play / save</string>
+    <string name="record_sample">Record Voice Sample (5s)</string>
+    <string name="sample_voice_label">Sample Voice / Voice Cloning:</string>
+    <string name="studio_title">Dream TTS Studio (Offline)</string>
+    <string name="synthesizing">Generating speech in natural voice…</string>
+    <string name="text_input_hint">பேச்சு தமிழில் டெக்ஸ்ட் டைப் செய்யவும்...</string>
+    <style name="Theme.DreamTTS" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
