@@ -1,0 +1,8 @@
+/app/build/
+/build/
+.gradle/
+.idea/
+.DS_Store
+temp_geetha/
+*.iml
+.akt/

@@ -1,0 +1,6 @@
+{
+  "name": "Dream TTS",
+  "description": "Dream TTS Offline Tamil Voice Studio with One-Time Model Download and Voice Cloning",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

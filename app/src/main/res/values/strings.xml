@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Dream TTS</string>
+    <string name="download_title">Download Voice Models</string>
+    <string name="download_desc">One-time download (~45MB) for 100% offline natural Tamil female voice studio and voice cloning.</string>
+    <string name="download_btn">Download Models Now</string>
+    <string name="downloading">Downloading voice assets (%1$d%%)…</string>
+    <string name="studio_title">Dream TTS Studio (Offline)</string>
+    <string name="text_input_hint">பேச்சு தமிழில் டெக்ஸ்ட் டைப் செய்யவும்...</string>
+    <string name="sample_voice_label">Sample Voice / Voice Cloning:</string>
+    <string name="record_sample">Record Voice Sample (5s)</string>
+    <string name="generate_audio">Generate Natural Speech</string>
+    <string name="synthesizing">Generating speech in natural voice…</string>
+    <string name="playback_ready">Speech ready to play / save</string>
+</resources>
